@@ -1,6 +1,7 @@
-id=TurnOffSensorsV2
-name=Turn Off Sensors V2
+id=TurnOffSensors
+name=Turn Off Sensors (Error 417)
 version=1.2
 versionCode=3
 author=WhoFoss
-description=Alterna Sensors Off lendo o estado real do sensor_privacy. Requer root via KernelSU ou Magisk.
+description=Automatically turn off sensors while screen is off, reading the real sensor_privacy state (Android 10-18 / API 29-38)
+updateJson=
